@@ -136,7 +136,7 @@ version — no plan history, so I cannot show forecast accuracy over time.
 Quantity history exists in the raw file but the reporting model discards it
 by design. Scrap, rework, and material costs are not modelled; hours are
 the only cost. I kept the limitations in the open because the alternative,
-a synthetic project dressed up as insight, helps nobody in an interview.
+a synthetic project dressed up as insight.
 
 Yuchen Zhang. I do BI and data solutions; this is me showing my semantic
 modelling in public.
